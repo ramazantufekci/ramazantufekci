@@ -15,15 +15,15 @@
 ### 👨‍💻 Şu anda üzerinde çalıştığım projeler
 
 
-- [ramazantufekci/fortinet](https://github.com/ramazantufekci/fortinet) -  (2 weeks ago)
+- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (today)
+
+- [ramazantufekci/fortinet](https://github.com/ramazantufekci/fortinet) -  (today)
 
 - [bilgislem/bilgislem.github.io](https://github.com/bilgislem/bilgislem.github.io) -  (1 month ago)
 
 - [ramazantufekci/decentramon](https://github.com/ramazantufekci/decentramon) -  (1 month ago)
 
 - [ramazantufekci/kod-coplugu](https://github.com/ramazantufekci/kod-coplugu) - Ortaya karışık (1 month ago)
-
-- [ramazantufekci/hadi-project](https://github.com/ramazantufekci/hadi-project) -  (2 months ago)
 
 
 
