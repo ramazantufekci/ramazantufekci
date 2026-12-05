@@ -15,9 +15,9 @@
 ### 👨‍💻 Şu anda üzerinde çalıştığım projeler
 
 
-- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (1 day ago)
+- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (2 days ago)
 
-- [ramazantufekci/fortinet](https://github.com/ramazantufekci/fortinet) -  (1 day ago)
+- [ramazantufekci/fortinet](https://github.com/ramazantufekci/fortinet) -  (2 days ago)
 
 - [bilgislem/bilgislem.github.io](https://github.com/bilgislem/bilgislem.github.io) -  (1 month ago)
 
