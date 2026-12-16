@@ -15,9 +15,9 @@
 ### 👨‍💻 Şu anda üzerinde çalıştığım projeler
 
 
-- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (3 days ago)
+- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (4 days ago)
 
-- [ramazantufekci/ramazantufekci.github.io](https://github.com/ramazantufekci/ramazantufekci.github.io) - Website  (4 days ago)
+- [ramazantufekci/ramazantufekci.github.io](https://github.com/ramazantufekci/ramazantufekci.github.io) - Website  (5 days ago)
 
 - [ramazantufekci/fortinet](https://github.com/ramazantufekci/fortinet) -  (1 week ago)
 
@@ -39,7 +39,7 @@
 
 - [ramazantufekci/xps-merge](https://github.com/ramazantufekci/xps-merge) ([v1.1](https://github.com/ramazantufekci/xps-merge/releases/tag/v1.1), 5 months ago)
 
-- [ramazantufekci/aws-serverless](https://github.com/ramazantufekci/aws-serverless) ([v1.0.4](https://github.com/ramazantufekci/aws-serverless/releases/tag/v1.0.4), 10 months ago)
+- [ramazantufekci/aws-serverless](https://github.com/ramazantufekci/aws-serverless) ([v1.0.4](https://github.com/ramazantufekci/aws-serverless/releases/tag/v1.0.4), 11 months ago)
 
 - [ramazantufekci/ramazantufekci](https://github.com/ramazantufekci/ramazantufekci) ([8](https://github.com/ramazantufekci/ramazantufekci/releases/tag/8), 1 year ago)
 
