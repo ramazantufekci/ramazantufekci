@@ -15,7 +15,7 @@
 ### 👨‍💻 Şu anda üzerinde çalıştığım projeler
 
 
-- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (6 days ago)
+- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (1 week ago)
 
 - [ramazantufekci/ramazantufekci.github.io](https://github.com/ramazantufekci/ramazantufekci.github.io) - Website  (1 week ago)
 
@@ -64,5 +64,5 @@
 </p>
 
 <div align="center">
-  <i>🌟 Son Güncelleme: 2026-12-18  21:24:05</i>
+  <i>🌟 Son Güncelleme: {#formdate#}</i>
 </div>
