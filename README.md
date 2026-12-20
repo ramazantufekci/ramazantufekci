@@ -64,5 +64,5 @@
 </p>
 
 <div align="center">
-  <i>🌟 Son Güncelleme: 2026-12-19  22:46:23</i>
+  <i>🌟 Son Güncelleme: {#formdate#}</i>
 </div>
