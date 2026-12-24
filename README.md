@@ -15,13 +15,13 @@
 ### 👨‍💻 Şu anda üzerinde çalıştığım projeler
 
 
-- [ramazantufekci/ci-cd](https://github.com/ramazantufekci/ci-cd) -  (1 day ago)
+- [ramazantufekci/ci-cd](https://github.com/ramazantufekci/ci-cd) -  (2 days ago)
 
-- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (2 days ago)
+- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (3 days ago)
 
 - [ramazantufekci/ramazantufekci.github.io](https://github.com/ramazantufekci/ramazantufekci.github.io) - Website  (1 week ago)
 
-- [ramazantufekci/fortinet](https://github.com/ramazantufekci/fortinet) -  (2 weeks ago)
+- [ramazantufekci/fortinet](https://github.com/ramazantufekci/fortinet) -  (3 weeks ago)
 
 - [bilgislem/bilgislem.github.io](https://github.com/bilgislem/bilgislem.github.io) -  (1 month ago)
 
@@ -64,5 +64,5 @@
 </p>
 
 <div align="center">
-  <i>🌟 Son Güncelleme: 2026-12-23  23:53:35</i>
+  <i>🌟 Son Güncelleme: {#formdate#}</i>
 </div>
