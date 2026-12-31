@@ -15,13 +15,13 @@
 ### 👨‍💻 Şu anda üzerinde çalıştığım projeler
 
 
-- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (6 days ago)
+- [ramazantufekci/ist-bt](https://github.com/ramazantufekci/ist-bt) -  (1 week ago)
 
 - [ramazantufekci/ci-cd](https://github.com/ramazantufekci/ci-cd) -  (1 week ago)
 
 - [ramazantufekci/ramazantufekci.github.io](https://github.com/ramazantufekci/ramazantufekci.github.io) - Website  (2 weeks ago)
 
-- [ramazantufekci/fortinet](https://github.com/ramazantufekci/fortinet) -  (3 weeks ago)
+- [ramazantufekci/fortinet](https://github.com/ramazantufekci/fortinet) -  (4 weeks ago)
 
 - [bilgislem/bilgislem.github.io](https://github.com/bilgislem/bilgislem.github.io) -  (2 months ago)
 
